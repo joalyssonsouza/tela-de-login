@@ -1,16 +1,48 @@
-# React + Vite
+# 🔐 Tela de Login
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interface de autenticação responsiva desenvolvida com React e Vite, com foco em uma experiência de usuário simples, moderna e intuitiva.
 
-Currently, two official plugins are available:
+O projeto conta com tela de login, cadastro de usuário e recuperação de senha, além de validações de formulário e adaptação para diferentes tamanhos de tela.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Acesse o projeto
 
-## React Compiler
+https://joalyssonsouza.github.io/tela-de-login/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Funcionalidades
 
-## Expanding the ESLint configuration
+- 🔐 Tela de login
+- 👤 Cadastro de usuário
+- 🔑 Recuperação de senha
+- 👁️ Mostrar e ocultar senha
+- 📧 Validação de e-mail
+- 🔒 Validação de senha
+- 📝 Validação do nome no cadastro
+- 📱 Layout responsivo para dispositivos móveis
+- 💻 Interface adaptada para desktop
+- 🎨 Animações e elementos visuais
+- ⚡ Interface desenvolvida com React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tecnologias utilizadas
+
+- React
+- JavaScript
+- Vite
+- CSS
+- Lucide React
+- Git e GitHub
+
+## 📱 Responsividade
+
+O projeto foi desenvolvido para funcionar em diferentes tamanhos de tela, incluindo:
+
+- 📱 Smartphones
+- 📲 Tablets
+- 💻 Notebooks
+- 🖥️ Desktops
+
+## 🚀 Como executar o projeto
+
+### 1. Clone o repositório
+
+```bash
+git clone https://github.com/joalyssonsouza/tela-de-login.git

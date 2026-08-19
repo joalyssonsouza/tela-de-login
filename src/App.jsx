@@ -61,6 +61,7 @@ function App() {
             </p>
 
           </div>
+
         </div>
 
 
@@ -113,6 +114,9 @@ function App() {
                       type="email"
                       id="forgot-email"
                       placeholder="Digite seu e-mail"
+                      required
+                      pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+                      title="Digite um e-mail válido. Exemplo: nome@gmail.com"
                     />
 
                   </div>
@@ -178,6 +182,9 @@ function App() {
                       type="text"
                       id="register-name"
                       placeholder="Digite seu nome"
+                      required
+                      minLength="3"
+                      title="Digite seu nome completo."
                     />
 
                   </div>
@@ -204,6 +211,9 @@ function App() {
                       type="email"
                       id="register-email"
                       placeholder="Digite seu e-mail"
+                      required
+                      pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+                      title="Digite um e-mail válido. Exemplo: nome@gmail.com"
                     />
 
                   </div>
@@ -234,6 +244,10 @@ function App() {
                       }
                       id="register-password"
                       placeholder="Crie uma senha"
+                      required
+                      minLength="8"
+                      pattern="(?=.*[A-Za-z])(?=.*\d).{8,}"
+                      title="A senha deve ter pelo menos 8 caracteres, incluindo uma letra e um número."
                     />
 
                     <button
@@ -324,6 +338,9 @@ function App() {
                       type="email"
                       id="login-email"
                       placeholder="Digite seu e-mail"
+                      required
+                      pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+                      title="Digite um e-mail válido. Exemplo: nome@gmail.com"
                     />
 
                   </div>
@@ -354,6 +371,10 @@ function App() {
                       }
                       id="login-password"
                       placeholder="Digite sua senha"
+                      required
+                      minLength="8"
+                      pattern="(?=.*[A-Za-z])(?=.*\d).{8,}"
+                      title="A senha deve ter pelo menos 8 caracteres, incluindo uma letra e um número."
                     />
 
                     <button
