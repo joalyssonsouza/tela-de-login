@@ -1,8 +1,8 @@
-# 🔐 Tela de Login
+# ✨ AURA — Tela de Autenticação
 
-Interface de autenticação responsiva desenvolvida com React e Vite, com foco em uma experiência de usuário simples, moderna e intuitiva.
+Interface de autenticação desenvolvida com React e Vite, inspirada em uma marca de moda contemporânea.
 
-O projeto conta com tela de login, cadastro de usuário e recuperação de senha, além de validações de formulário e adaptação para diferentes tamanhos de tela.
+O projeto apresenta uma experiência de autenticação moderna, elegante e responsiva, com foco em design, usabilidade e adaptação para diferentes dispositivos.
 
 ## 🌐 Acesse o projeto
 
@@ -17,9 +17,11 @@ https://joalyssonsouza.github.io/tela-de-login/
 - 📧 Validação de e-mail
 - 🔒 Validação de senha
 - 📝 Validação do nome no cadastro
+- 🌐 Login visual com Google, Apple e Facebook
 - 📱 Layout responsivo para dispositivos móveis
-- 💻 Interface adaptada para desktop
-- 🎨 Animações e elementos visuais
+- 💻 Interface adaptada para notebooks e desktops
+- 🎨 Identidade visual própria da AURA
+- ✨ Elementos visuais e animações
 - ⚡ Interface desenvolvida com React
 
 ## 🛠️ Tecnologias utilizadas
@@ -29,16 +31,32 @@ https://joalyssonsouza.github.io/tela-de-login/
 - Vite
 - CSS
 - Lucide React
-- Git e GitHub
+- Git
+- GitHub
 
 ## 📱 Responsividade
 
-O projeto foi desenvolvido para funcionar em diferentes tamanhos de tela, incluindo:
+O projeto foi desenvolvido para proporcionar uma experiência consistente em diferentes tamanhos de tela:
 
 - 📱 Smartphones
 - 📲 Tablets
 - 💻 Notebooks
 - 🖥️ Desktops
+
+A interface utiliza técnicas de responsividade para adaptar os elementos da autenticação ao tamanho disponível da tela.
+
+## 🎯 Objetivo do projeto
+
+Este projeto foi desenvolvido com foco no aprimoramento de habilidades em desenvolvimento Front-end, especialmente em:
+
+- Construção de interfaces com React
+- Organização de componentes e estados
+- Formulários e validações
+- Responsividade
+- Experiência do usuário (UX)
+- Design de interfaces (UI)
+- Utilização de bibliotecas de ícones
+- Versionamento com Git e GitHub
 
 ## 🚀 Como executar o projeto
 

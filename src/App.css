@@ -1,6 +1,8 @@
-/* ==============================
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap');
+
+/* =========================================================
    RESET
-============================== */
+   ========================================================= */
 
 * {
   margin: 0;
@@ -8,15 +10,31 @@
   box-sizing: border-box;
 }
 
-body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: #0f172a;
+html {
+  width: 100%;
+  min-height: 100%;
 }
 
+body {
+  width: 100%;
+  min-height: 100vh;
 
-/* ==============================
-   CONTAINER PRINCIPAL
-============================== */
+  font-family: 'Inter', sans-serif;
+
+  background: #f4f1ec;
+  color: #1c1b19;
+
+  overflow-x: hidden;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+/* =========================================================
+   TELA PRINCIPAL
+   ========================================================= */
 
 .auth-container {
   width: 100%;
@@ -25,15 +43,12 @@ body {
 
   display: flex;
 
-  background: #0f172a;
-
-  overflow: hidden;
+  background: #f4f1ec;
 }
 
-
-/* ==============================
+/* =========================================================
    PAINEL PRINCIPAL
-============================== */
+   ========================================================= */
 
 .auth-panel {
   width: 100%;
@@ -41,95 +56,46 @@ body {
   min-height: 100dvh;
 
   display: grid;
-  grid-template-columns: 1fr 1fr;
-
-  overflow: hidden;
-
-  border-radius: 0;
+  grid-template-columns: 52% 48%;
 
   background: #ffffff;
+
+  overflow: hidden;
 }
 
-
-/* ==============================
+/* =========================================================
    PAINEL VISUAL
-============================== */
+   ========================================================= */
 
 .visual-panel {
   position: relative;
 
-  display: flex;
-  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
 
-  padding: 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  padding: 52px 58px;
 
   overflow: hidden;
 
   color: #ffffff;
 
-  background: linear-gradient(
-    135deg,
-    #1e3a8a,
-    #2563eb
-  );
+  background:
+    linear-gradient(
+      135deg,
+      #171614 0%,
+      #24221f 48%,
+      #393631 100%
+    );
 }
 
-
-/* CONTEÚDO DO PAINEL VISUAL */
-
-.visual-content {
-  position: relative;
-  z-index: 2;
-
-  max-width: 470px;
-}
-
-
-/* TAG */
-
-.visual-tag {
-  display: inline-block;
-
-  margin-bottom: 22px;
-
-  font-size: 14px;
-  font-weight: 500;
-
-  letter-spacing: 1.5px;
-
-  color: rgba(255, 255, 255, 0.9);
-}
-
-
-/* TÍTULO */
-
-.visual-content h1 {
-  margin-bottom: 24px;
-
-  font-size: clamp(42px, 4vw, 58px);
-  font-weight: 700;
-
-  line-height: 1.08;
-
-  color: #ffffff;
-}
-
-
-/* DESCRIÇÃO */
-
-.visual-content p {
-  max-width: 440px;
-
-  font-size: 17px;
-  line-height: 1.7;
-
-  color: rgba(255, 255, 255, 0.9);
-}
-
-
-/* ==============================
-   FORMAS ANIMADAS
-============================== */
+/* =========================================================
+   FORMAS DECORATIVAS
+   ========================================================= */
 
 .shape {
   position: absolute;
@@ -137,297 +103,297 @@ body {
   border-radius: 50%;
 
   pointer-events: none;
-
-  opacity: 0.22;
-
-  filter: blur(2px);
 }
-
 
 .shape-one {
-  width: 300px;
-  height: 300px;
+  width: 620px;
+  height: 620px;
 
-  top: -100px;
-  right: -70px;
+  top: -300px;
+  right: -220px;
 
-  background: #93c5fd;
-
-  animation: floatOne 8s ease-in-out infinite;
+  border: 1px solid rgba(255, 255, 255, 0.08);
 }
-
 
 .shape-two {
-  width: 190px;
-  height: 190px;
+  width: 420px;
+  height: 420px;
 
-  bottom: 40px;
-  left: -70px;
+  bottom: -230px;
+  left: -210px;
 
-  background: #bfdbfe;
-
-  animation: floatTwo 7s ease-in-out infinite;
+  border: 1px solid rgba(255, 255, 255, 0.08);
 }
-
 
 .shape-three {
-  width: 130px;
-  height: 130px;
+  width: 260px;
+  height: 260px;
 
-  top: 48%;
-  right: 12%;
+  top: 30%;
+  right: 10%;
 
-  background: #dbeafe;
-
-  animation: floatThree 6s ease-in-out infinite;
+  background: rgba(255, 255, 255, 0.025);
 }
 
+.shape-four {
+  width: 120px;
+  height: 120px;
 
-/* ==============================
-   ANIMAÇÕES
-============================== */
+  bottom: 22%;
+  left: 35%;
 
-@keyframes floatOne {
-  0%,
-  100% {
-    transform: translate(0, 0) scale(1);
-  }
-
-  50% {
-    transform: translate(-30px, 25px) scale(1.1);
-  }
+  border: 1px solid rgba(255, 255, 255, 0.06);
 }
 
+/* =========================================================
+   LOGO
+   ========================================================= */
 
-@keyframes floatTwo {
-  0%,
-  100% {
-    transform: translate(0, 0);
-  }
+.brand-logo {
+  position: relative;
+  z-index: 2;
 
-  50% {
-    transform: translate(35px, -30px);
-  }
+  font-family: 'Playfair Display', serif;
+
+  font-size: 28px;
+  font-weight: 600;
+
+  letter-spacing: 9px;
 }
 
+/* =========================================================
+   CONTEÚDO VISUAL
+   ========================================================= */
 
-@keyframes floatThree {
-  0%,
-  100% {
-    transform: translate(0, 0) scale(1);
-  }
+.visual-content {
+  position: relative;
+  z-index: 2;
 
-  50% {
-    transform: translate(20px, -25px) scale(1.15);
-  }
+  max-width: 600px;
 }
 
+.visual-tag {
+  display: block;
 
-/* ==============================
+  margin-bottom: 22px;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  letter-spacing: 3px;
+
+  color: rgba(255, 255, 255, 0.58);
+}
+
+.visual-content h1 {
+  margin-bottom: 25px;
+
+  font-family: 'Playfair Display', serif;
+
+  font-size: clamp(52px, 5.5vw, 82px);
+  font-weight: 500;
+
+  line-height: 1.02;
+
+  letter-spacing: -2px;
+}
+
+.visual-content p {
+  max-width: 470px;
+
+  font-size: 15px;
+
+  line-height: 1.8;
+
+  color: rgba(255, 255, 255, 0.66);
+}
+
+/* =========================================================
+   RODAPÉ VISUAL
+   ========================================================= */
+
+.visual-footer {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding-top: 22px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 2px;
+
+  color: rgba(255, 255, 255, 0.45);
+}
+
+/* =========================================================
    PAINEL DO FORMULÁRIO
-============================== */
+   ========================================================= */
 
 .form-panel {
-  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
 
+  display: flex;
   flex-direction: column;
   justify-content: center;
 
-  padding: 70px;
+  padding: 60px clamp(45px, 7vw, 110px);
 
   background: #ffffff;
 
-  animation-duration: 0.5s;
-  animation-timing-function: ease;
-  animation-fill-mode: both;
+  overflow-y: auto;
 }
 
+/* =========================================================
+   MARCA
+   ========================================================= */
 
-.login-mode {
-  animation-name: slideFromRight;
+.form-brand {
+  margin-bottom: 22px;
+
+  font-family: 'Playfair Display', serif;
+
+  font-size: 25px;
+  font-weight: 600;
+
+  letter-spacing: 7px;
+
+  color: #1d1c1a;
 }
 
-
-.register-mode {
-  animation-name: slideFromLeft;
-}
-
-.forgot-mode {
-  animation-name: slideFromRight;
-}
-
-
-/* ==============================
-   ANIMAÇÃO DO FORMULÁRIO
-============================== */
-
-@keyframes slideFromRight {
-  from {
-    opacity: 0;
-    transform: translateX(30px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-
-@keyframes slideFromLeft {
-  from {
-    opacity: 0;
-    transform: translateX(-30px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-
-/* ==============================
-   TÍTULOS DO FORMULÁRIO
-============================== */
+/* =========================================================
+   TÍTULO
+   ========================================================= */
 
 .form-panel h2 {
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 
-  font-size: 38px;
-  font-weight: 700;
+  font-family: 'Playfair Display', serif;
 
-  line-height: 1.2;
+  font-size: clamp(32px, 3vw, 42px);
+  font-weight: 500;
 
-  color: #0f172a;
+  line-height: 1.15;
+
+  letter-spacing: -0.8px;
+
+  color: #1d1c1a;
 }
 
+.form-description {
+  max-width: 430px;
 
-.form-panel > p {
-  margin-bottom: 35px;
+  margin-bottom: 34px;
 
-  font-size: 16px;
+  font-size: 13px;
 
-  line-height: 1.5;
+  line-height: 1.75;
 
-  color: #64748b;
+  color: #817c75;
 }
 
-
-/* ==============================
-   GRUPO DOS INPUTS
-============================== */
+/* =========================================================
+   INPUTS
+   ========================================================= */
 
 .input-group {
-  margin-bottom: 20px;
+  width: 100%;
+
+  margin-bottom: 19px;
 }
-
-
-/* LABEL */
 
 .input-group label {
   display: block;
 
   margin-bottom: 8px;
 
-  text-align: left;
-
-  font-size: 14px;
+  font-size: 11px;
   font-weight: 600;
 
-  color: #334155;
+  letter-spacing: 0.3px;
+
+  color: #383530;
 }
-
-
-/* ==============================
-   WRAPPER DO INPUT
-============================== */
 
 .input-wrapper {
   position: relative;
 
-  display: flex;
-  align-items: center;
-
   width: 100%;
 }
-
-
-/* ÍCONE ESQUERDO */
 
 .input-icon {
   position: absolute;
 
-  left: 15px;
+  left: 16px;
+  top: 50%;
 
-  color: #94a3b8;
+  transform: translateY(-50%);
+
+  color: #9a958d;
 
   pointer-events: none;
 
-  transition: color 0.2s ease;
+  z-index: 2;
 }
-
-
-/* INPUT */
 
 .input-wrapper input {
   width: 100%;
+  height: 52px;
 
-  padding: 14px 46px 14px 44px;
+  padding: 0 48px;
 
-  border: 1px solid #cbd5e1;
-
-  border-radius: 10px;
+  border: 1px solid #dfdcd7;
+  border-radius: 9px;
 
   outline: none;
 
   background: #ffffff;
 
-  font-family: inherit;
-  font-size: 15px;
+  font-size: 16px;
 
-  color: #0f172a;
+  color: #24221f;
 
   transition:
     border-color 0.2s ease,
-    box-shadow 0.2s ease;
+    box-shadow 0.2s ease,
+    background 0.2s ease;
 }
-
-
-/* PLACEHOLDER */
 
 .input-wrapper input::placeholder {
-  color: #94a3b8;
+  color: #aaa59e;
 }
 
-
-/* FOCUS */
+.input-wrapper input:hover {
+  border-color: #c9c5be;
+}
 
 .input-wrapper input:focus {
-  border-color: #2563eb;
+  border-color: #33302b;
 
   box-shadow:
-    0 0 0 3px rgba(37, 99, 235, 0.12);
+    0 0 0 3px rgba(51, 48, 43, 0.06);
 }
 
-
-.input-wrapper input:focus ~ .input-icon {
-  color: #64748b;
-}
-
-
-/* ==============================
-   BOTÃO MOSTRAR SENHA
-============================== */
+/* =========================================================
+   MOSTRAR SENHA
+   ========================================================= */
 
 .password-toggle {
   position: absolute;
 
-  right: 12px;
   top: 50%;
+  right: 13px;
 
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
 
   display: flex;
   align-items: center;
@@ -435,37 +401,74 @@ body {
 
   transform: translateY(-50%);
 
-  padding: 0;
-
   border: none;
 
   background: transparent;
 
-  color: #94a3b8;
+  color: #969189;
+
+  cursor: pointer;
+}
+
+.password-toggle:hover {
+  color: #292723;
+}
+
+.password-toggle:focus-visible {
+  outline: 2px solid #292723;
+  outline-offset: 2px;
+}
+
+/* =========================================================
+   BOTÃO PRINCIPAL
+   ========================================================= */
+
+.primary-button {
+  width: 100%;
+  height: 52px;
+
+  margin-top: 7px;
+
+  border: none;
+  border-radius: 9px;
+
+  background: #1f1d1a;
+  color: #ffffff;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  letter-spacing: 0.5px;
 
   cursor: pointer;
 
   transition:
-    color 0.2s ease,
-    transform 0.2s ease;
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
+.primary-button:hover {
+  background: #34312d;
 
-.password-toggle:hover {
-  color: #64748b;
+  transform: translateY(-1px);
 
-  transform: translateY(-50%) scale(1.05);
+  box-shadow:
+    0 10px 24px rgba(0, 0, 0, 0.12);
 }
 
+.primary-button:active {
+  transform: translateY(0);
+}
 
-/* ==============================
-   ESQUECEU A SENHA
-============================== */
+/* =========================================================
+   ESQUECEU SENHA
+   ========================================================= */
 
 .forgot-password {
   display: block;
 
-  margin: -5px 0 20px auto;
+  margin: -1px 0 21px auto;
 
   padding: 0;
 
@@ -473,94 +476,154 @@ body {
 
   background: transparent;
 
-  color: #2563eb;
-
-  font-family: inherit;
-  font-size: 13px;
+  font-size: 11px;
   font-weight: 500;
 
-  cursor: pointer;
+  color: #625e58;
 
-  transition: color 0.2s ease;
+  cursor: pointer;
 }
 
-
 .forgot-password:hover {
-  color: #1d4ed8;
+  color: #1e1c19;
 
   text-decoration: underline;
 }
 
+/* =========================================================
+   LOGIN SOCIAL
+   ========================================================= */
 
-/* ==============================
-   BOTÃO PRINCIPAL
-============================== */
-
-/*
-   IMPORTANTE:
-   Aqui usamos apenas o botão
-   direto dentro do form.
-
-   Assim o botão do olho
-   NÃO recebe este estilo.
-*/
-
-.form-panel form > button[type='submit'] {
+.social-login {
   width: 100%;
 
-  padding: 14px;
+  margin-top: 27px;
+}
 
-  border: none;
+.social-divider {
+  display: flex;
+  align-items: center;
 
-  border-radius: 10px;
+  gap: 13px;
 
-  background: #1e3a8a;
+  margin-bottom: 17px;
 
-  color: #ffffff;
+  color: #a09b94;
+}
 
-  font-family: inherit;
+.social-divider::before,
+.social-divider::after {
+  content: '';
 
-  font-size: 15px;
+  flex: 1;
+
+  height: 1px;
+
+  background: #e8e5e0;
+}
+
+.social-divider span {
+  white-space: nowrap;
+
+  font-size: 10px;
+
+  color: #99948d;
+}
+
+/* =========================================================
+   BOTÕES SOCIAIS
+   ========================================================= */
+
+.social-buttons {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 10px;
+}
+
+.social-button {
+  min-height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  border: 1px solid #dfdcd7;
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #292723;
+
+  font-size: 11px;
   font-weight: 600;
 
   cursor: pointer;
 
   transition:
-    background 0.3s ease,
+    border-color 0.2s ease,
+    background 0.2s ease,
     transform 0.2s ease,
-    box-shadow 0.3s ease;
+    box-shadow 0.2s ease;
 }
 
+.social-button:hover {
+  border-color: #c5c1ba;
 
-.form-panel form > button[type='submit']:hover {
-  background: #2563eb;
+  background: #faf9f7;
+
+  transform: translateY(-1px);
 
   box-shadow:
-    0 8px 20px rgba(37, 99, 235, 0.25);
+    0 7px 18px rgba(0, 0, 0, 0.07);
 }
 
-
-.form-panel form > button[type='submit']:active {
-  transform: scale(0.98);
+.social-button:active {
+  transform: translateY(0);
 }
 
+/* =========================================================
+   ÍCONES SOCIAIS
+   ========================================================= */
 
-/* ==============================
-   TEXTO DE CADASTRO
-============================== */
+.brand-icon {
+  width: 18px;
+  height: 18px;
+
+  flex-shrink: 0;
+}
+
+.google-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.apple-icon {
+  color: #111111;
+}
+
+.facebook-icon {
+  color: #1877f2;
+}
+
+/* =========================================================
+   CRIAR CONTA
+   ========================================================= */
 
 .register-text {
   margin-top: 25px;
 
   text-align: center;
 
-  font-size: 14px;
+  font-size: 11px;
 
-  line-height: 1.5;
+  line-height: 1.6;
 
-  color: #64748b;
+  color: #88837c;
 }
-
 
 .register-text button {
   padding: 0;
@@ -569,134 +632,307 @@ body {
 
   background: transparent;
 
-  color: #2563eb;
-
-  font-family: inherit;
+  color: #272521;
 
   font-size: inherit;
   font-weight: 600;
 
   cursor: pointer;
-
-  transition: color 0.2s ease;
 }
 
-
 .register-text button:hover {
-  color: #1d4ed8;
-
   text-decoration: underline;
 }
 
+/* =========================================================
+   CADASTRO
+   ========================================================= */
 
-/* ==============================
-   RESPONSIVIDADE — TABLET
-============================== */
+.register-mode {
+  padding-top: 45px;
+  padding-bottom: 45px;
+}
 
-@media (max-width: 768px) {
+/* =========================================================
+   RECUPERAÇÃO
+   ========================================================= */
+
+.forgot-mode {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+  .auth-panel {
+    grid-template-columns: 45% 55%;
+  }
+
+  .visual-panel {
+    padding: 42px;
+  }
+
+  .form-panel {
+    padding: 50px 45px;
+  }
+
+  .social-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .social-button {
+    min-height: 46px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    min-height: 100%;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
   .auth-container {
+    width: 100%;
+
+    min-height: 100vh;
     min-height: 100dvh;
 
-    padding: 0;
+    display: block;
 
-    overflow: hidden;
+    background: #ffffff;
   }
 
   .auth-panel {
     width: 100%;
+
+    min-height: 100vh;
     min-height: 100dvh;
 
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
 
-    border-radius: 0;
-
-    overflow-y: auto;
-    overflow-x: hidden;
+    overflow: visible;
   }
 
-  .visual-panel {
-    min-height: 300px;
+  /* ---------------------------------------------------------
+     PAINEL VISUAL MOBILE
+     --------------------------------------------------------- */
 
-    padding: 45px 35px;
+  .visual-panel {
+    width: 100%;
+
+    min-height: 290px;
+
+    padding: 28px 25px;
+
+    flex-shrink: 0;
+  }
+
+  .brand-logo {
+    font-size: 22px;
+
+    letter-spacing: 7px;
+  }
+
+  .visual-content {
+    max-width: 100%;
+  }
+
+  .visual-tag {
+    margin-bottom: 12px;
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
   }
 
   .visual-content h1 {
-    font-size: 42px;
+    margin-bottom: 13px;
+
+    font-size: 38px;
+
+    letter-spacing: -1px;
   }
 
   .visual-content p {
-    font-size: 16px;
+    max-width: 330px;
+
+    font-size: 12px;
+
+    line-height: 1.65;
   }
+
+  .visual-footer {
+    padding-top: 15px;
+
+    font-size: 7px;
+
+    letter-spacing: 1.4px;
+  }
+
+  /* ---------------------------------------------------------
+     FORMULÁRIO MOBILE
+     --------------------------------------------------------- */
 
   .form-panel {
-    padding: 45px 35px;
-  }
-}
+    width: 100%;
 
+    min-height: calc(100vh - 290px);
+    min-height: calc(100dvh - 290px);
 
-/* ==============================
-   RESPONSIVIDADE — CELULAR
-============================== */
+    display: block;
 
-@media (max-width: 480px) {
-  .visual-panel {
-    min-height: 260px;
+    padding: 38px 25px 35px;
 
-    padding: 35px 25px;
+    overflow: visible;
   }
 
-  .visual-content h1 {
-    font-size: 34px;
-  }
+  .form-brand {
+    margin-bottom: 17px;
 
-  .visual-content p {
-    font-size: 15px;
-  }
+    font-size: 21px;
 
-  .form-panel {
-    padding: 35px 25px;
+    letter-spacing: 6px;
   }
 
   .form-panel h2 {
-    font-size: 30px;
-  }
-
-  .form-panel > p {
-    font-size: 14px;
-
-    margin-bottom: 28px;
-  }
-}
-
-.input-wrapper:hover input {
-  border-color: #94a3b8;
-}
-
-.input-wrapper:hover .input-icon {
-  color: #64748b;
-}
-
-.input-wrapper:focus-within input {
-  border-color: #2563eb;
-  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
-}
-
-.input-wrapper:focus-within .input-icon {
-  color: #2563eb;
-}
-
-/* ==============================
-   RECUPERAÇÃO DE SENHA
-============================== */
-
-.forgot-mode h2 {
     margin-bottom: 10px;
+
+    font-size: 29px;
+  }
+
+  .form-description {
+    margin-bottom: 27px;
+
+    font-size: 12px;
+
+    line-height: 1.65;
+  }
+
+  .input-group {
+    margin-bottom: 17px;
+  }
+
+  .input-group label {
+    font-size: 11px;
+  }
+
+  /*
+    16px é intencional no mobile.
+    Evita o zoom automático em campos no iPhone/Safari.
+  */
+
+  .input-wrapper input {
+    height: 50px;
+
+    font-size: 16px;
+  }
+
+  .primary-button {
+    height: 50px;
+  }
+
+  .social-login {
+    margin-top: 25px;
+  }
+
+  .social-buttons {
+    grid-template-columns: 1fr;
+
+    gap: 9px;
+  }
+
+  .social-button {
+    width: 100%;
+
+    min-height: 48px;
+
+    justify-content: center;
+
+    font-size: 12px;
+  }
+
+  .register-text {
+    margin-top: 22px;
+
+    padding-bottom: 5px;
+  }
+
+  .register-mode,
+  .forgot-mode {
+    padding-top: 38px;
+    padding-bottom: 35px;
+  }
 }
 
-.forgot-mode > p {
-    line-height: 1.5;
+/* =========================================================
+   CELULARES PEQUENOS
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+  .visual-panel {
+    min-height: 270px;
+
+    padding: 24px 21px;
+  }
+
+  .visual-content h1 {
+    font-size: 33px;
+  }
+
+  .visual-content p {
+    font-size: 11px;
+  }
+
+  .visual-footer {
+    font-size: 6.5px;
+  }
+
+  .form-panel {
+    min-height: calc(100vh - 270px);
+    min-height: calc(100dvh - 270px);
+
+    padding: 32px 21px 30px;
+  }
+
+  .form-panel h2 {
+    font-size: 27px;
+  }
+
+  .social-button {
+    min-height: 46px;
+  }
 }
 
-.forgot-mode .input-group {
-    margin-top: 24px;
+/* =========================================================
+   TELAS MUITO ALTAS / GRANDES
+   ========================================================= */
+
+@media (min-width: 1600px) {
+
+  .visual-panel {
+    padding-left: 80px;
+    padding-right: 80px;
+  }
+
+  .form-panel {
+    padding-left: 100px;
+    padding-right: 100px;
+  }
 }
